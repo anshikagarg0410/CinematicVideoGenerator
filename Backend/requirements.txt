@@ -1,0 +1,7 @@
+Flask
+Flask-Cors
+# Add any libraries your .pth model needs (e.g., torch, torchvision, numpy, opencv-python)
+#
+# Example:
+# torch
+# numpy
